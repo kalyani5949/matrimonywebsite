@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrimony Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+     <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+   
+    
+  <div class="top-navbar">
+   <div class="logo-section">
+  <img src="images/logo.png" alt="Logo" class="logo-icon">
+  <span class="logo-text">Wedding <strong>Matrimony</strong></span>
+</div>
+
+    <div class="top-links">
+      <a href="index.html">About</a>
+      <a href="#" id="faqBtn">FAQ</a>
+     <a href="#" id="contactBtn">Contact</a>
+     <a href="profile.html" class="user-icon">
+      <i class="fa-regular fa-circle-user"></i>
+    </a>
+    </div>
+  </div>
+
+
+    <!-- Contact Modal -->
+  <div id="contactModal" class="modal">
+    <div class="modal-content">
+      <span class="closecon" id="closeModal">&times;</span>
+      <h2>Contact Us Easy and Fast</h2>
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+
+        <label for="email">Mail-Id</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Your message here..."></textarea>
+
+        <button type="submit" class="submit-btncon">Send Enquiry</button>
+      </form>
+    </div>
+  </div>
+
+
+  <div class="main-navbar">
+   <div class="logo-section1">
+  <img src="images/logomain.png" alt="Logo" class="logo-icon">
+  <span class="logo-text">Wedding <strong>Matrimony</strong></span>
+</div>
+
+    <div class="nav-links">
+<div class="dropdown" onclick="window.location.href='explore.html'">
+  <button class="dropbtn">
+    Explore  <i class="fa-solid fa-angle-down"></i>
+  </button>
+</div>
+<a href="plans.html">Plans</a>
+<a href="gallery.html">Gallery</a>
+<a href="dashboard.html">Dashboard</a>
+  <a href="register.html">
+  <button class="register-btn">Register</button>
+</a>
+  </div>
+  </div>
+
+
+
+<div id="overlay-container"></div>
+
+<div id="faqContainer">
+  <h4>Frequently asked questions</h4>
+  <button class="close-btn" id="closeFaq">✖</button>
+  <div class="faq-box">
+    <div class="faq-item">
+      <span>How Matrimony Works ?</span>
+      <span class="plus">+</span>
+    </div>
+    <div class="faq-item">
+      <span>Printing and typesetting industry?</span>
+      <span class="plus">+</span>
+    </div>
+    <div class="faq-item">
+      <span>Why do we use it?</span>
+      <span class="plus">+</span>
+    </div>
+    <div class="faq-item">
+      <span>There are many variations of passages?</span>
+      <span class="plus">+</span>
+    </div>
+    <div class="faq-item">
+      <span>Where can I get some?</span>
+      <span class="plus">+</span>
+    </div>
+  </div>
+</div>
+
+
+  
+    <div class="hero-section">
+    <div class="overlay">
+      <div class="content">
+        <h4>#1 Matrimony</h4>
+        <h1>FIND YOUR <br> <span>RIGHT MATCH</span> HERE</h1>
+        <p>Most Trusted Matrimony In The World</p>
+        
+        <div class="form">
+          <button class="search-btn">Search</button>
+          <select>
+            <option disabled selected>I’m looking for</option>
+            <option>Groom</option>
+            <option>Bride</option>
+          </select>
+          <select>
+            <option disabled selected>Marital Status</option>
+            <option>Single</option>
+            <option>Divorced</option>
+          </select>
+          <select>
+            <option disabled selected>Select an address</option>
+            <option>New York</option>
+            <option>California</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <img src="images/herodownimg.png" alt="Couple Illustration" class="couple-img">
+  </div>
+
+
+     <h2>Find Your <span>Special Someone</span></h2>
+
+  <div class="plans-container">
+   
+    <div class="left-panel">
+      <div class="get-plan">GET <br><span>PLAN</span></div>
+    </div>
+
+    
+    <div class="plan-box bronce">
+      <div>BRONCE</div>
+      <div>100 Profile View</div>
+      <div class="rocket-icon">
+  <img src="images/rocket.png" alt="rocket" />
+</div>
+    </div>
+
+  
+    <div class="plan-box silver">
+      <div>SILVER</div>
+      <div>500 Profile View</div>
+     <div class="rocket-icon">
+  <img src="images/rocket.png" alt="rocket" />
+</div>
+    </div>
+
+   
+    <div class="plan-box gold">
+      <div>GOLD</div>
+      <div>1000 Profile View</div>
+     <div class="rocket-icon">
+  <img src="images/rocket.png" alt="rocket" />
+</div>
+    </div>
+  </div>
+
+
+
+
+    <section class="matrimony-section">
+    <div class="content-container">
+      <div class="left-section">
+        <div class="logo-title">
+          <div class="logo">
+    <img src="images/mr&mrs.png" alt="Mr. & Mrs. Logo" />
+  </div>
+          <h1>WHY YOU <span class="highlight">CHOOSE</span> US ?</h1>
+          <p class="subtitle">Most Trusted And Premium Matromony</p>
+        </div>
+        <div class="cards">
+          <div class="card">
+            <img src="images/genuine.png" alt="Genuine">
+            <h3>Genuine Profiles</h3>
+            <p>Contact Genuine Profiles With 100% Verified Mobile</p>
+          </div>
+          <div class="card">
+            <img src="images/trusted.png" alt="Trusted">
+            <h3>Most Trusted</h3>
+            <p>Contact Genuine Profiles With 100% Verified Mobile</p>
+          </div>
+          <div class="card">
+            <img src="images/1600+.png" alt="Weddings">
+            <h3>1600+ Weddings</h3>
+            <p>Contact Genuine Profiles With 100% Verified Mobile</p>
+          </div>
+        </div>
+      </div>
+    <div class="right-section">
+  <div class="overlay-strip"></div>
+  <img src="images/whychooseus.jpg" alt="Couple" />
+</div>
+    </div>
+  </section>
+
+
+<section class="wm">
+   <div class="wmcontainer">
+    <!-- Left Section with Main Image -->
+  <div class="wmleft-image">
+  <div class="green"></div>
+  <img src="images/wmimg1.jpg" alt="Wedding Archway" class="base-image">
+  <img src="images/wimg2.jpeg" alt="Couple Hands" class="overlay-image">
+  <div class="orange"></div>
+</div>
+
+    <!-- Right Content Section -->
+    <div class="wmright-content">
+      <h1>WELCOME TO</h1>
+      <h1><span>WEDDING MATRIMONY</span></h1>
+      <p>Best wedding matrimony. It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.<br>
+      There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+      <a href="#">CLICK HERE</a> to start your matrimony service
+
+     
+      <div class="support-section">
+        <div class="support-item">
+          <img src="https://img.icons8.com/ios-filled/50/000000/new-post.png" alt="Email">
+          <h4><strong>Get Support</strong><br>bcweddingmatrimony@gmail.com</h4>
+        </div>
+        <div class="support-item">
+          <img src="https://img.icons8.com/ios-filled/50/000000/phone.png" alt="Phone">
+          <h4><strong>Enquiry</strong><br>9876543210</h4>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+   <div class="trusted-container">
+  <div class="trusted-header">
+    <h6>
+      1500+ <span class="bold">TRUSTED</span><span class="highlight">CUSTOMERS</span>
+    </h6>
+    <img src="images/1500+.png" alt="Trusted Customers Icon" class="trusted-icon">
+  </div>
+  <img src="images/flower2.png" alt="Trusted Customers Decoration" class="trusted-image">
+</div>
+
+
+ <div class="container">
+    <div class="review-card">
+      <img src="images/nearestgall4.jpeg" alt="Riyan" />
+      <h3>Riyan</h3>
+      <p class="review-text">
+        I found my match on jai bharat.com on one month.Not yet married butgoing steady with him.There cheers to here.Fairy tales....<a href="#" class="read-more">Read more</a>
+      </p>
+    </div>
+
+    <div class="review-card">
+      <img src="images/photogall3.jpeg" alt="Rekha" />
+      <h3>Rekha</h3>
+      <p class="review-text">
+        I found my match on jai bharat.com on one month.Not yet married butgoing steady with him.There cheers to here.Fairy tales....<a href="#" class="read-more">Read more</a>
+      </p>
+    </div>
+
+    <div class="reviews-section">
+      <h2>Matrimony<br />Service<br />Customer<br /><a href="#">Reviews</a></h2>
+      <div class="stars">
+  <span>★★★★</span>
+  <span class="half-star">★</span>
+  <span class="rating-text"> |4.5/5</span>
+</div>
+      <button class="view-all-btn">View All</button>
+    </div>
+  </div>
+
+
+<div class="timeline-container">
+  <div class="corner-bl"></div>
+  <div class="corner-br"></div>
+  <div class="center-line"></div>
+
+  <!-- Step 1 -->
+  <div class="timeline-item">
+    <div class="left">
+      <div class="timeline-content">
+        <h3><i class="fas fa-hand-point-right"></i> Register</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.Lorem Ipsum has been the industry's standard dummy text ever. </p>
+        <img class="illustration" src="images/left1.png" />
+      </div>
+    </div>
+    <div class="right">
+      <div class="timeline-content">
+        <h3><i class="fas fa-hand-point-right"></i> Find your Match</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.Lorem Ipsum has been the industry's standard dummy text ever.</p>
+        <img class="illustration" src="images/mr&mrs.png" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Step 2 -->
+  <div class="timeline-item">
+    <div class="left">
+      <div class="timeline-content">
+        <h3><i class="fas fa-hand-point-right"></i> Send Interest</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.Lorem Ipsum has been the industry's standard dummy text ever.</p>
+        <img class="illustration" src="images/left2.png" />
+      </div>
+    </div>
+    <div class="right">
+      <div class="timeline-content">
+        <h3><i class="fas fa-hand-point-right"></i> Get Profile Info</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.Lorem Ipsum has been the industry's standard dummy text ever.</p>
+        <img class="illustration" src="images/plan.png" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Step 3 -->
+  <div class="timeline-item">
+    <div class="left">
+      <div class="timeline-content">
+        <h3><i class="fas fa-hand-point-right"></i> Start Chat</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.Lorem Ipsum has been the industry's standard dummy text ever.</p>
+        <img class="illustration" src="images/1500+.png" />
+      </div>
+    </div>
+    <div class="right">
+      <div class="timeline-content">
+        <h3><i class="fas fa-hand-point-right"></i> Getting Married</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.Lorem Ipsum has been the industry's standard dummy text ever.</p>
+        <img class="illustration" src="images/right3.png" />
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="married-section">
+  <div class="married-content">
+    <div class="heading-wrapper">
+      <h1>RECENT MARRIED <span class="highlight">COUPLES</span></h1>
+      <img src="images/recent.png" alt="Married Couple" class="title-image" />
+    </div>
+    <img class="divider" src="images/flower1.png" alt="Floral Divider" />
+
+    <div class="gallery-section">
+      <img src="images/couple1.jpg" alt="Couple 1">
+      <img src="images/couple2.jpg" alt="Couple 2">
+      <img src="images/galleryimg1.jpg" alt="Couple 3">
+      <img src="images/couple4.jpg" alt="Couple 4">
+    </div>
+  </div>
+</div>
+
+
+ <div class="stats-container">
+    <div class="stat-block">
+      <img src="images/stat1.png" alt="Groom and Bride">
+      <div class="stat-title">Total Groom & Bride Biodatas</div>
+      <div class="stat-number">4450+</div>
+    </div>
+    <div class="stat-block">
+      <img src="https://img.icons8.com/emoji/96/000000/man-in-tuxedo.png" alt="Groom">
+      <div class="stat-title">Total Groom Biodatas</div>
+      <div class="stat-number">2325+</div>
+    </div>
+    <div class="stat-block">
+      <img src="https://img.icons8.com/emoji/96/000000/bride-with-veil.png" alt="Bride">
+      <div class="stat-title">Total Bride Biodatas</div>
+      <div class="stat-number">2125+</div>
+    </div>
+    <div class="stat-block">
+      <img src="images/1600+.png" alt="Wedding Rings">
+      <div class="stat-title">Total Successful Marriages</div>
+      <div class="stat-number">1500+</div>
+    </div>
+  </div>
+
+
+   <footer class="footer">
+    <div class="footer-container">
+      <!-- Get in Touch -->
+      <div class="footer-section">
+        <h3>Get In Touch</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 road, Chennai</p>
+        <p><i class="fas fa-phone-alt"></i> 9876543210</p>
+        <p><i class="fas fa-envelope"></i> abcmatrimony@gmail.com</p>
+      </div>
+
+      <!-- Resources -->
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <p>About Us</p>
+        <p>Contact Us</p>
+        <p>Guide</p>
+      </div>
+
+      <!-- Support -->
+      <div class="footer-section">
+        <h3>Support</h3>
+        <p>Help Center</p>
+        <p>Safty Information</p>
+        <p>Cancellation Options</p>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="footer-section">
+        <h3>FOLLOW US</h3>
+        <div class="social-icons">
+           <img src="https://img.icons8.com/color/48/instagram-new.png" alt="Instagram">
+  <img src="https://img.icons8.com/color/48/whatsapp--v1.png" alt="WhatsApp">
+  <img src="https://img.icons8.com/color/48/facebook-new.png" alt="Facebook">
+        </div>
+      </div>
+
+      <!-- App Download -->
+      <div class="footer-section">
+        <h4>Download Our APP</h4>
+        <div class="app-buttons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/512px-Google_Play_Store_badge_EN.svg.png" alt="Google Play" class="app-store">
+          <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" class="app-store">
+        </div>
+      </div>
+    </div>
+  </footer>
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+  console.log("DOM ready");
+
+  const contactBtn = document.getElementById("contactBtn");
+  const contactModal = document.getElementById("contactModal");
+  const closeModal = document.getElementById("closeModal");
+
+  if (!contactBtn) {
+    console.error("❌ contactBtn not found");
+    return;
+  }
+  if (!contactModal) {
+    console.error("❌ contactModal not found");
+    return;
+  }
+  if (!closeModal) {
+    console.error("❌ closeModal not found");
+    return;
+  }
+
+  // Show the modal on button click
+  contactBtn.addEventListener("click", function (e) {
+    e.preventDefault();
+    contactModal.style.display = "flex";
+  });
+
+  // Hide the modal on close button click
+  closeModal.addEventListener("click", function () {
+    contactModal.style.display = "none";
+  });
+
+  // Close modal when clicking outside the modal content
+  window.addEventListener("click", function (e) {
+    if (e.target === contactModal) {
+      contactModal.style.display = "none";
+    }
+  });
+});
+
+
+</script>
+<script src="script.js"></script>
+
+</body>
+</html>

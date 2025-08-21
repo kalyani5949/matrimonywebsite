@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+     <link rel="stylesheet" href="style.css">
+     <style>
+
+.profile-align{
+
+    background:#b0b0ee;
+
+}
+
+.profile-container {
+  max-width: 700px;
+  position: absolute;
+  left:600px;
+  top: 300px;
+  
+ 
+}
+   
+
+
+    .profile-container h2 {
+      text-align: left;
+      margin-bottom: 20px;
+      font-size: 30px;
+    }
+
+    h2::after {
+      content: " 👤";
+    }
+
+    .profile-item {
+      margin: 20px 0;
+      font-size: 25px;
+    }
+
+    .profile-item b {
+      display: inline-block;
+      width: 180px;
+    }
+
+    .update-btn {
+      display: block;
+        padding: 14px 70px;
+      background-color: #1d297f;
+      color: white;
+      border: none;
+      font-size: 26px;
+      margin-bottom: 300px;
+      cursor: pointer;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+   
+
+.sidebar-profile{
+ width: 280px;
+      background: #fff;
+      border-right: 2px solid #ddd;
+      padding: 20px 10px;
+      box-sizing: border-box;
+      flex-shrink: 0;
+      height:800px;
+}
+
+ .sidebar img {
+      width: 90%;
+      height: auto;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+    .sidebar a {
+      display: flex;
+      align-items: center;
+      font-size: 20px;
+      color: #000;
+      padding: 12px 20px;
+      width: 100%;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .sidebar a i {
+      margin-right: 12px;
+      width: 30px;
+      text-align: center;
+    }
+
+    .sidebar a:hover {
+      background-color: #f4f4f4;
+      border-radius: 8px;
+    }
+.requestprofile{
+  margin-bottom: 50px;
+}
+   .requestprofile h1 {
+      margin-left: 20px;
+     margin-top: 50px;
+      
+    }
+
+    .request-list {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin-top: 100px;
+    }
+
+    .request-card {
+      display: flex;
+      width:1200px;
+      background-color: white;
+      box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-left: 200px;
+    }
+
+    .info-section {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .user-details {
+      font-size: 20px;
+    }
+
+    .user-details h3 {
+      margin: 0 0 10px 0;
+    }
+
+    .user-details p {
+      margin: 4px 0;
+      font-size: 22px;
+    }
+
+    .actions-section {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-end;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    .button {
+      padding: 10px 30px;
+      border: none;
+      color: white;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .button-add {
+      background-color: #00c400;
+    }
+
+    .button-remove {
+      background-color: #f12b2b;
+    }
+
+    .button-view {
+      background-color: navy;
+      color: white;
+      border-radius: 5px;
+      padding: 14px 30px;
+      margin-top: 10px;
+      font-weight: bold;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+      cursor: pointer;
+    }
+
+    .request-time {
+      margin-top: 150px;
+      font-size: 16px;
+    }
+
+.chart-containers{
+width:80%;
+  margin-bottom: 80px;
+  height:1400px;
+}
+   h5{
+    font-size: 40px;
+    margin-top: 60px;
+    margin-bottom: 50px;
+    margin-left: 200px;
+   }
+
+      svg {
+      width: 80%;
+      height: auto;
+      background-color: #fff;
+      border: 0.5px solid #ccc;
+      box-shadow: rgb(42, 42, 42);
+      margin-left: 200px;
+    }
+
+    .line {
+      fill: none;
+      stroke: navy;
+      stroke-width: 2;
+    }
+
+    .grid-line {
+      stroke: gray;
+      stroke-width: 1;
+      stroke-opacity: 0.5;
+    }
+
+  
+     </style>
+
+</head>
+<body>
+    
+  <div class="top-navbar">
+   <div class="logo-section">
+  <img src="images/logo.png" alt="Logo" class="logo-icon">
+  <span class="logo-text">Wedding <strong>Matrimony</strong></span>
+</div>
+
+    <div class="top-links">
+      <a href="index.html">About</a>
+      <a href="#" id="faqBtn">FAQ</a>
+       <a href="#" id="contactBtn">Contact</a>
+     <i class="fa-regular fa-circle-user"></i>
+    </div>
+  </div>
+
+  <div class="main-navbar">
+   <div class="logo-section1">
+  <img src="images/logomain.png" alt="Logo" class="logo-icon">
+  <span class="logo-text">Wedding <strong>Matrimony</strong></span>
+</div>
+
+    <div class="nav-links">
+<div class="dropdown" onclick="window.location.href='explore.html'">
+  <button class="dropbtn">
+    Explore  <i class="fa-solid fa-angle-down"></i>
+  </button>
+</div>
+<a href="plans.html">Plans</a>
+<a href="gallery.html">Gallery</a>
+<a href="dashboard.html">Dashboard</a>
+     <a href="register.html">
+  <button class="register-btn">Register</button>
+</a>
+  </div>
+  </div>
+
+  <div class="profilealign">
+<section class="sidebar-profile">
+<div class="dash-wrapper">
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <img src="images/dashboard.jpeg" alt="User Photo">
+    <a href="#"><i class="fas fa-tachometer-alt"></i> DashBoard</a>
+    <a href="#"><i class="fas fa-user"></i> Profile</a>
+    <a href="#"><i class="fas fa-heart"></i> Interest</a>
+    <a href="#"><i class="fas fa-comments"></i> Chat List</a>
+    <a href="#"><i class="fas fa-calendar-alt"></i> Plan</a>
+    <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+  </div>
+</section>
+
+   <div class="profile-container">
+    <h2>My Profile</h2>
+    <div class="profile-item"><b>Name:</b> Eleanor Pena</div>
+    <div class="profile-item"><b>ID:</b> ABC9876532</div>
+    <div class="profile-item"><b>DOB:</b> 05-05-2000</div>
+    <div class="profile-item"><b>Age:</b> 25</div>
+    <div class="profile-item"><b>Gender:</b> Female</div>
+    <div class="profile-item"><b>Address:</b> 1/3, Church Street, Central Chennai</div>
+    <div class="profile-item"><b>Religion:</b> Christion</div>
+    <div class="profile-item"><b>Caste:</b> Nadar</div>
+    <div class="profile-item"><b>Qualification:</b> B.E (ECE)</div>
+    <div class="profile-item"><b>Work:</b> Office Chennai</div>
+    <div class="profile-item"><b>Status:</b> Single</div>
+    <div class="profile-item"><b>Heroscope:</b> Pisces</div>
+
+    <button class="update-btn">Update Profile</button>
+  </div>
+</div>
+
+
+  <h1 class="requestprofile">New Request</h1>
+  <div class="request-list">
+    <!-- Request Card 1 -->
+    <div class="request-card">
+      <div class="info-section">
+        <img src="https://images.filmibeat.com/img/popcorn/profile_photos/will-smith-20140926100002-4527.jpg" alt="John Smith" class="avatar" />
+        <div class="user-details">
+          <h3>John Smith</h3>
+          <p>Age: 21</p>
+          <p>Height: 5.7</p>
+          <p>Job: Working</p>
+          <p>City: Chennai</p>
+          <button class="button button-view">View Profile</button>
+        </div>
+      </div>
+      <div class="actions-section">
+        <div class="btn-group">
+          <button class="button button-add">Add</button>
+          <button class="button button-remove">Remove</button>
+        </div>
+        <div class="request-time">Request on: 10:30 AM, 18 April 2025</div>
+      </div>
+    </div>
+
+    <!-- Request Card 2 -->
+    <div class="request-card">
+      <div class="info-section">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEPzhNzXrkP18FVMaFmUhLxzB8AVlTyLlMQ&s" alt="Smith K" class="avatar" />
+        <div class="user-details">
+          <h3>Smith K</h3>
+          <p>Age: 25</p>
+          <p>Height: 5.9</p>
+          <p>Job: Working</p>
+          <p>City: Chennai</p>
+          <button class="button button-view">View Profile</button>
+        </div>
+      </div>
+      <div class="actions-section">
+        <div class="btn-group">
+          <button class="button button-add">Add</button>
+          <button class="button button-remove">Remove</button>
+        </div>
+        <div class="request-time">Request on: 11:30 AM, 18 April 2025</div>
+      </div>
+    </div>
+  </div>
+
+  <h5>Profile Views</h5>
+
+<div class="chart-containers">
+  <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+    
+    <line x1="50" y1="350" x2="550" y2="350" stroke="black" stroke-width="2"/> 
+    <line x1="50" y1="350" x2="50" y2="50" stroke="black" stroke-width="2"/>   
+
+  
+    <g stroke="#666" stroke-width="1">
+     
+      <line x1="50" y1="83.33" x2="550" y2="83.33" />
+      <line x1="50" y1="116.66" x2="550" y2="116.66" />
+      <line x1="50" y1="150" x2="550" y2="150" />
+      <line x1="50" y1="183.33" x2="550" y2="183.33" />
+      <line x1="50" y1="216.66" x2="550" y2="216.66" />
+      <line x1="50" y1="250" x2="550" y2="250" />
+      <line x1="50" y1="283.33" x2="550" y2="283.33" />
+      <line x1="50" y1="316.66" x2="550" y2="316.66" />
+      <line x1="50" y1="350" x2="550" y2="350" />
+    </g>
+
+   
+    <g font-size="12" fill="black" text-anchor="end">
+      <text x="45" y="354">0</text>
+      <text x="45" y="320">10</text>
+      <text x="45" y="287">20</text>
+      <text x="45" y="253">30</text>
+      <text x="45" y="220">40</text>
+      <text x="45" y="186">50</text>
+      <text x="45" y="153">60</text>
+      <text x="45" y="120">70</text>
+      <text x="45" y="86">80</text>
+    </g>
+
+
+  
+    <polyline 
+      fill="none" 
+      stroke="navy" 
+      stroke-width="3"
+      points="
+        50,350
+        100,310
+        150,290
+        200,250
+        250,200
+        300,200
+        350,200
+        400,200
+        450,200
+        500,200"
+    />
+  </svg>
+</div>
+</div>
+
+
+
+ <footer class="footer">
+    <div class="footer-container">
+      <!-- Get in Touch -->
+      <div class="footer-section">
+        <h3>Get In Touch</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 road, Chennai</p>
+        <p><i class="fas fa-phone-alt"></i> 9876543210</p>
+        <p><i class="fas fa-envelope"></i> abcmatrimony@gmail.com</p>
+      </div>
+
+      <!-- Resources -->
+      <div class="footer-section">
+        <h3>Resources</h3>
+        <p>About Us</p>
+        <p>Contact Us</p>
+        <p>Guide</p>
+      </div>
+
+      <!-- Support -->
+      <div class="footer-section">
+        <h3>Support</h3>
+        <p>Help Center</p>
+        <p>Safty Information</p>
+        <p>Cancellation Options</p>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="footer-section">
+        <h3>FOLLOW US</h3>
+        <div class="social-icons">
+           <img src="https://img.icons8.com/color/48/instagram-new.png" alt="Instagram">
+  <img src="https://img.icons8.com/color/48/whatsapp--v1.png" alt="WhatsApp">
+  <img src="https://img.icons8.com/color/48/facebook-new.png" alt="Facebook">
+        </div>
+      </div>
+
+      <!-- App Download -->
+      <div class="footer-section">
+        <h4>Download Our APP</h4>
+        <div class="app-buttons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/512px-Google_Play_Store_badge_EN.svg.png" alt="Google Play" class="app-store">
+          <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" class="app-store">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+let lines = '';
+for (let i = 0; i < 10; i++) {
+  let y = 50 + i * (300 / 9);
+  lines += `<line x1="50" y1="${y}" x2="550" y2="${y}" />\n`;
+}
+
+  </script>
+  
+</body>
+</html>
